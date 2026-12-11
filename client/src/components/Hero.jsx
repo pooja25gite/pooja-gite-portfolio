@@ -67,12 +67,12 @@ export default function Hero() {
               Explore Projects
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
             </a>
-            <a
+            {/* <a
               href="#contact"
               className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl glass-card text-slate-200 font-semibold hover:border-cyan-400/50 transition-all"
             >
               Get In Touch
-            </a>
+            </a> */}
           </motion.div>
 
           {/* Direct Contact Pills */}
